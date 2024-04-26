@@ -1,13 +1,13 @@
 <div align="center">
 
-# ⚡ Protocol Engineer & Distributed Systems Researcher
+# ⚡ Software Engineer | AI & Generative AI Specialist
 
-[![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)](https://ethereum.org)
-[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://golang.org/)
-[![Solana](https://img.shields.io/badge/Solana-14F195?style=for-the-badge&logo=solana&logoColor=black)](https://solana.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
 
-*Building the infrastructure for the next generation of decentralized networks.*
+*Architecting the future of intelligent systems through LLM Orchestration and Agentic AI.*
 
 </div>
 
@@ -15,27 +15,21 @@
 
 ## 🔬 About Me
 
-I am a **Systems Engineer** focused on **L1 optimization**, **consensus mechanisms**, and **applied cryptography**. My work revolves around testing protocol invariants and building high-performance distributed state synchronization systems.
+I am a **Software Engineer** specializing in **AI Engineering** and **Generative AI**. My work focuses on building robust production-grade AI systems, ranging from Retrieval-Augmented Generation (RAG) pipelines to complex multi-agent orchestrations. I bridge the gap between core software engineering and the latest advancements in Large Language Models.
 
-```rust
-struct Engineer {
-    focus: &'static [&'static str],
-    languages: &'static [&'static str],
-    infrastructure: &'static [&'static str],
-    philosophy: &'static str,
-}
+```python
+class AIEngineer:
+    def __init__(self):
+        self.focus = [
+            "LLM Orchestration (LangChain/LlamaIndex)",
+            "Generative AI & Agentic Workflows",
+            "Vector Databases & RAG Optimization",
+            "AI Infrastructure & Model Deployment"
+        ]
+        self.stack = ["Python", "TypeScript", "Rust", "SQL"]
+        self.philosophy = "Building AI that is reliable, scalable, and impactful."
 
-const ME: Engineer = Engineer {
-    focus: &[
-        "L1 Protocol Engineering",
-        "EVM Differential Testing",
-        "State Sync Optimization",
-        "Zero-Knowledge Proofs",
-    ],
-    languages: &["Rust", "Go", "C++", "Solidity"],
-    infrastructure: &["EVM (revm)", "P2P Networking", "Distributed Ledgers", "TEEs"],
-    philosophy: "Simplicity is the ultimate sophistication in distributed design.",
-};
+me = AIEngineer()
 ```
 
 ---
@@ -46,20 +40,20 @@ const ME: Engineer = Engineer {
 <tr>
 <td width="50%">
 
-### ⚙️ Protocol Engineering
-- Consensus Layer Research
-- Differential Testing for Hard Forks
-- P2P Analysis & Optimization
-- Block Building & PBS Infrastructure
+### 🤖 Generative AI & LLMs
+- Prompt Engineering & Prompt Ops
+- Fine-tuning (LoRA/QLoRA)
+- RAG (Retrieval-Augmented Generation)
+- Multi-Agent System Design
 
 </td>
 <td width="50%">
 
-### 🚀 Performance & Systems
-- Low-Latency Systems in Rust
-- EVM Internals & Custom Interpreters
-- Memory-Efficient Data Structures
-- Hardware-Accelerated Cryptography
+### ⚙️ AI Engineering
+- Vector DBs (Pinecone, Milvus, Chroma)
+- LLM Monitoring & Evaluation
+- Backend Architecture for AI
+- Scalable Data Pipelines
 
 </td>
 </tr>
@@ -69,18 +63,18 @@ const ME: Engineer = Engineer {
 
 ## 📌 Featured Projects
 
-### 🔄 [Distributed State Sync](https://github.com/davidmusk2002-boop/distributed-state-sync)
-A high-performance system for synchronizing state across distributed nodes with automated checkpointing and ledger management.
+### 🧠 [Distributed State Sync](https://github.com/davidmusk2002-boop/distributed-state-sync)
+A high-performance system for synchronizing state across distributed nodes—now integrating AI-driven anomaly detection for ledger consistency.
 
 ### 🧪 [Hard Fork Differential Tester](https://github.com/davidmusk2002-boop/hf-diff-test)
-An EVM-based testing suite that uses `revm` and `proptest` to find behavioral divergences between different Ethereum hard fork specifications.
+Automated testing suite for EVM forks, utilizing AI-generated fuzzing payloads to identify protocol edge cases.
 
 ---
 
 ## 📫 Connect
 
 - **GitHub**: [@davidmusk2002-boop](https://github.com/davidmusk2002-boop)
-- **LinkedIn**: [Professional Profile](https://linkedin.com)
+- **LinkedIn**: [Professional AI Profile](https://linkedin.com)
 
 </div>
 
